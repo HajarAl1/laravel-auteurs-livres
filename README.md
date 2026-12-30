@@ -4,6 +4,17 @@ Application Laravel qui gère des **auteurs** et leurs **livres**, avec une rela
 
 Les quatre opérations CRUD sont disponibles pour les deux tables : afficher la liste, ajouter, modifier et supprimer.
 
+## Aperçu
+
+### Liste des auteurs
+![Liste des auteurs](screenshots/auteurs.png)
+
+### Liste des livres
+![Liste des livres](screenshots/livres.png)
+
+### Suppression bloquée si l'auteur a encore des livres
+![Message d'erreur](screenshots/suppression-bloquee.png)
+
 ## Modèle de données
 
 | Auteur | Livre |
@@ -30,11 +41,11 @@ Clé étrangère `livres.auteur_id` :
 
 ## Installation
 
-Prérequis : PHP 8.3 ou plus, Composer et MySQL.
+Prérequis : PHP 8.4.1 ou plus, Composer et MySQL.
 
 ```bash
-git clone <url-du-depot>
-cd GestionLaravel
+git clone https://github.com/HajarAl1/laravel-auteurs-livres.git
+cd laravel-auteurs-livres
 composer install
 cp .env.example .env
 php artisan key:generate
